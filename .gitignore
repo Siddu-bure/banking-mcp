@@ -1,0 +1,16 @@
+# Python virtualenv
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Generated at runtime
+banking.db
+*.log
+
+# Claude / local agent state
+.claude/
+
+# OS
+.DS_Store
